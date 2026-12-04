@@ -1,0 +1,6 @@
+# DBeaver workspace metadata
+.dbeaver/
+
+# Operating system files
+Thumbs.db
+.DS_Store
